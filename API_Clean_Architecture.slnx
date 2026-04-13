@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/A.API/">
+    <Project Path="Movies_API/Movies_API.csproj" />
+  </Folder>
+  <Folder Name="/B.Application/">
+    <Project Path="Movies_Application/Movies_Application.csproj" />
+  </Folder>
+  <Folder Name="/C.Infrastructure/">
+    <Project Path="Movies_Infrastructure/Movies_Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/D.Domain/">
+    <Project Path="Movies_Domain/Movies_Domain.csproj" />
+  </Folder>
+  <Folder Name="/Documentations/">
+    <File Path="1.Explications.md" />
+    <File Path="2.Configurations.md" />
+    <File Path="3.Nugets.md" />
+    <File Path="4.Implementation.md" />
+    <File Path="5.Controller.md" />
+  </Folder>
+</Solution>
